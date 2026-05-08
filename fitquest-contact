@@ -1,59 +1,74 @@
-# FitQuest Contact Form
+<!DOCTYPE html>
+</head>
+<body>
 
-Landing page com formulário de contato moderno inspirado em jogos e academias.
+  <div class="overlay"></div>
 
-## Tecnologias utilizadas
+  <main class="container">
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Forms API (via POST)
-- GitHub Pages
+    <section class="left-content">
+      <h1>FITQUEST</h1>
+      <p>
+        Transforme seus treinos em uma aventura.
+        Evolua, complete desafios e alcance o próximo nível.
+      </p>
+    </section>
 
-## Funcionalidades
+    <section class="form-card">
 
-✅ Validação de formulário
-✅ Campos obrigatórios
-✅ Destaque visual para erros
-✅ Loader de envio
-✅ Botão desativado durante envio
-✅ Integração com Google Forms
-✅ Responsivo
-✅ Visual neon gamer
+      <div class="card-glow"></div>
 
-## Campos do formulário
+      <h2>Entre em contato</h2>
+      <p class="subtitle">
+        Tire dúvidas, envie sugestões ou participe da comunidade FitQuest.
+      </p>
 
-- Nome
-- E-mail
-- Telefone
-- Mensagem
+      <form id="contactForm">
 
-## Como executar
+        <div class="input-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" placeholder="Seu nome" />
+          <span class="error-message">Campo obrigatório</span>
+        </div>
 
-1. Clone o repositório
-2. Abra o arquivo `index.html`
+        <div class="input-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seuemail@email.com" />
+          <span class="error-message">Digite um e-mail válido</span>
+        </div>
 
-Ou publique utilizando GitHub Pages.
+        <div class="input-group">
+          <label for="phone">Telefone</label>
+          <input type="tel" id="phone" placeholder="(31) 99999-9999" />
+          <span class="error-message">Digite um telefone válido</span>
+        </div>
 
-## Como publicar no GitHub Pages
+        <div class="input-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" rows="5" placeholder="Digite sua mensagem"></textarea>
+          <span class="error-message">Campo obrigatório</span>
+        </div>
 
-1. Faça upload do projeto no GitHub
-2. Vá em:
+        <button type="submit" id="submitBtn">
+          <span class="btn-text">Enviar mensagem</span>
 
-Settings → Pages
+          <span class="loader hidden"></span>
+        </button>
 
-3. Em Source selecione:
+        <p id="successMessage" class="success hidden">
+          Mensagem enviada com sucesso!
+        </p>
 
-Deploy from a branch
+        <p id="errorSubmitMessage" class="submit-error hidden">
+          Ocorreu um erro ao enviar. Tente novamente.
+        </p>
 
-4. Escolha:
+      </form>
 
-- Branch: main
-- Folder: /root
+    </section>
 
-5. Clique em Save
+  </main>
 
-O site ficará disponível em:
-
-```txt
-https://seuusuario.github.io/nome-do-repositorio
+  <script src="script.js"></script>
+</body>
+</html>
