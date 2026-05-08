@@ -1,0 +1,59 @@
+# FitQuest Contact Form
+
+Landing page com formulário de contato moderno inspirado em jogos e academias.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Forms API (via POST)
+- GitHub Pages
+
+## Funcionalidades
+
+✅ Validação de formulário
+✅ Campos obrigatórios
+✅ Destaque visual para erros
+✅ Loader de envio
+✅ Botão desativado durante envio
+✅ Integração com Google Forms
+✅ Responsivo
+✅ Visual neon gamer
+
+## Campos do formulário
+
+- Nome
+- E-mail
+- Telefone
+- Mensagem
+
+## Como executar
+
+1. Clone o repositório
+2. Abra o arquivo `index.html`
+
+Ou publique utilizando GitHub Pages.
+
+## Como publicar no GitHub Pages
+
+1. Faça upload do projeto no GitHub
+2. Vá em:
+
+Settings → Pages
+
+3. Em Source selecione:
+
+Deploy from a branch
+
+4. Escolha:
+
+- Branch: main
+- Folder: /root
+
+5. Clique em Save
+
+O site ficará disponível em:
+
+```txt
+https://seuusuario.github.io/nome-do-repositorio
